@@ -6,21 +6,21 @@ int main() {
 	string codigo, nombres, apellidos, direccion, fecha_nacimiento;
 	int telefono = 0, id_tipo_sangre = 0, id_estudiante = 0;
 
-	cout << "Ingrese codigo: ";
+	cout << "Ingrese Codigo (formato E001, max 4 caracteres): ";
 	cin >> codigo;
 	cin.ignore();
-	cout << "Ingrese nombres: ";
+	cout << "Ingrese Nombres (solo letras y espacios, max 60): ";
 	getline(cin, nombres);
-	cout << "Ingrese apellidos: ";
+	cout << "Ingrese Apellidos (solo letras y espacios, max 60): ";
 	getline(cin, apellidos);
-	cout << "Ingrese direccion: ";
+	cout << "Ingrese Direccion (max 100 caracteres): ";
 	getline(cin, direccion);
-	cout << "Ingrese telefono: ";
+	cout << "Ingrese Telefono (8 digitos, solo numeros): ";
 	cin >> telefono;
 	cin.ignore();
-	cout << "Ingrese fecha de nacimiento: ";
+	cout << "Ingrese fecha de nacimiento (AAAA-MM-DD): ";
 	getline(cin, fecha_nacimiento);
-	cout << "Ingrese tipo de sangre: ";
+	cout << "Ingrese tipo de sangre (numero existente en catalogo): ";
 	cin >> id_tipo_sangre;
 
 	Estudiante e = Estudiante(nombres, apellidos, direccion, telefono, fecha_nacimiento, id_tipo_sangre, codigo, id_estudiante);
@@ -29,21 +29,21 @@ int main() {
 	//Actualizacion de datos
 	cout << "Ingrese el ID a modificar: ";
 	cin >> id_estudiante;
-	cout << "Ingrese codigo: ";
+	cout << "Ingrese Codigo (formato E001, max 4 caracteres): ";
 	cin >> codigo;
 	cin.ignore();
-	cout << "Ingrese nombres: ";
+	cout << "Ingrese Nombres (solo letras y espacios, max 60): ";
 	getline(cin, nombres);
-	cout << "Ingrese apellidos: ";
+	cout << "Ingrese Apellidos (solo letras y espacios, max 60): ";
 	getline(cin, apellidos);
-	cout << "Ingrese direccion: ";
+	cout << "Ingrese Direccion (max 100 caracteres): ";
 	getline(cin, direccion);
-	cout << "Ingrese telefono: ";
+	cout << "Ingrese Telefono (8 digitos, solo numeros): ";
 	cin >> telefono;
 	cin.ignore();
-	cout << "Ingrese fecha de nacimiento: ";
+	cout << "Ingrese fecha de nacimiento (AAAA-MM-DD): ";
 	getline(cin, fecha_nacimiento);
-	cout << "Ingrese tipo de sangre: ";
+	cout << "Ingrese tipo de sangre (numero existente en catalogo): ";
 	cin >> id_tipo_sangre;
 
 	e.setId_estudiante(id_estudiante);
